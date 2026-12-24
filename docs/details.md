@@ -185,7 +185,7 @@ from the first draft.
 
 ## How comparisons are decided
 
-From [`vla-evals`](https://github.com/abyyworld/vla-evals), extended here:
+From `vla-evals` (not public), extended here:
 
 - **Paired by episode.** Both runs face identical `(template, seed)` episodes.
   Runs on different suites are refused.
@@ -230,7 +230,7 @@ category (30–80 episodes) can resolve only large ones. Smaller effects come ba
 Built on two earlier projects instead of rebuilding them (details and commit
 hashes in [VENDORED.md](../VENDORED.md)):
 
-- [`vla-evals`](https://github.com/abyyworld/vla-evals): paired statistics
+- `vla-evals` (not public): paired statistics
   (bootstrap, exact McNemar, sample size), the seeded fixed-suite design, and
   the "refuse to call an underpowered comparison" verdict logic.
 - [`Interactive-correction-for-manipulation`](https://github.com/abyyworld/Interactive-correction-for-manipulation):

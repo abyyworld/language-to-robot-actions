@@ -8,7 +8,7 @@ file says where it came from in its docstring.
 
 | File here | Source | Commit | Changes |
 |---|---|---|---|
-| `src/lang2act/stats.py` | [vla-evals](https://github.com/abyyworld/vla-evals) `src/policy_evals/stats.py` | `346c494` | Unchanged up to `required_episodes`. Added: Wilson interval, template-clustered paired bootstrap, McNemar sample size (`required_pairs`), Holm correction. |
+| `src/lang2act/stats.py` | vla-evals (not public) `src/policy_evals/stats.py` | `346c494` | Unchanged up to `required_episodes`. Added: Wilson interval, template-clustered paired bootstrap, McNemar sample size (`required_pairs`), Holm correction. |
 | `tests/test_stats.py` (first half) | vla-evals `tests/test_stats.py` | `346c494` | Import path only. |
 | `src/lang2act/compare.py` | vla-evals `src/policy_evals/compare.py` | `346c494` | Rewritten around the same rules: paired episodes only, interval plus exact test, "underpowered" with a sample-size estimate instead of a silent pass. The ship/no-ship gate became better / worse / equivalent / underpowered. |
 | `src/lang2act/harness.py` (suite + pairing rule) | vla-evals `benchmark.py`, `conf/benchmarks/*.yaml` | `346c494` | Same idea (versioned suite file, identical seeds for every condition, per-episode records); new implementation for LLM planners with resumable JSONL output. |

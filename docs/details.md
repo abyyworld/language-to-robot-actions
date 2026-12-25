@@ -51,7 +51,7 @@ which includes local models through Ollama. Two prompt versions: `basic` and
 model of the table and rejects impossible steps. It catches an object that isn't
 there, picking something with a block on top, picking with a full hand or
 placing with an empty one, placing onto an occupied block, stacks that are too
-tall, a full bowl, points off the table or against the bowl, and **grasps and
+tall, a full bowl, points off the table, too close to the robot base, against the bowl or too close to another block, and **grasps and
 placements the arm cannot reach**. Reach is checked by solving the Panda's
 inverse kinematics, not by a distance rule. Each finding is written for the LLM
 to read; the planner gets up to two rounds to fix the plan. A second mode,

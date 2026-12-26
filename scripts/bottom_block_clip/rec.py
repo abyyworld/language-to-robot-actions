@@ -7,7 +7,7 @@ from lang2act.plan import Plan, pick, place_at
 from lang2act.sim.world import TabletopWorld
 from lang2act.tasks import make_task, _free_spot
 from lang2act.verifier import Verifier
-H = pathlib.Path(__file__).parent; seed, mode = int(sys.argv[1]), sys.argv[2]
+H = pathlib.Path(__file__).parent; (H / "rec").mkdir(exist_ok=True); seed, mode = int(sys.argv[1]), sys.argv[2]
 task = make_task("unstack_all", seed); ref = task.reference.steps; top, mid = ref[0].object, ref[2].object; bottom = task.scene.get(mid).on
 w = TabletopWorld(task.scene.to_sim_objects()); w.reset(); m, d = w.model, w.data; v = Verifier(w, "symbolic")
 spot = _free_spot(task.scene, np.random.default_rng(1), taken=[np.array([ref[1].x, ref[1].y]), np.array([ref[3].x, ref[3].y])])

@@ -2,9 +2,9 @@
 
 Type what you want in plain English, a language model writes the steps for a simulated robot arm, and a checker tests them before the arm moves.
 
-![The simulated arm putting a purple block in a bowl and stacking a yellow one on it](docs/media/demo.gif)
+[![Animation. The order is "get the bottom block out" of a tower of three. With the checker off, the simulated arm comes back with the top block. Eight tries follow: six times it takes the top one, once it drops it, once it knocks the tower over. With the checker on, the arm doesn't move and the checker says the green block is on top of the red one, move it off first. A new order moves the top two off first and then takes out the bottom one.](media/bottom_block.webp)](media/bottom_block.mp4)
 
-The plan in this clip came from the built-in reference planner, which already knows the right answer. No language model was involved.
+Asked for the bottom block, with the checker off, the arm grabs the top one. With the checker on, it refuses to start and says why. Those are eight tries on eight tables, all shown. The orders were written by hand, so no language model got this wrong. It is all simulated. The scripts that made it are in [scripts/bottom_block_clip](scripts/bottom_block_clip/).
 
 ## Where it stands
 
